@@ -1,0 +1,74 @@
+@import "./src/styles/fonts.css";
+@import "./src/styles/tokens.css";
+
+:root {
+  --min-text-size: 12px;
+  --min-icon-size: 12px;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans-zh);
+  background: var(--app-bg-light);
+}
+
+body * {
+  font-size: max(var(--min-text-size), 1em);
+}
+
+svg,
+.lucide {
+  min-width: var(--min-icon-size);
+  min-height: var(--min-icon-size);
+}
+
+.dark body {
+  background: var(--app-bg-dark);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.8);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(209, 243, 102, 0.6);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.3) transparent;
+}
+
+.dark * {
+  scrollbar-color: rgba(255, 255, 255, 0.1) transparent;
+}

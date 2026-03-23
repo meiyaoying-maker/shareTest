@@ -1,0 +1,11 @@
+:root {
+  --app-bg-light: #f8fafc;
+  --app-bg-dark: #020617;
+  --feedback-border: rgba(148, 163, 184, 0.28);
+  --feedback-bg-light: rgba(255, 255, 255, 0.75);
+  --feedback-bg-dark: rgba(15, 23, 42, 0.5);
+  --feedback-muted-light: #64748b;
+  --feedback-muted-dark: #94a3b8;
+  --feedback-accent: #d1f366;
+  --feedback-error: #ef4444;
+}

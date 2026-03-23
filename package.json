@@ -1,0 +1,36 @@
+{
+  "name": "share_project",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "gate5": "node scripts/gate5/run-gate5.mjs",
+    "test:gate4": "playwright test tests/gate4-page-optimization.spec.ts",
+    "test:home-explore": "playwright test tests/gate4-home-explore-regression.spec.ts",
+    "test:gates-main": "playwright test tests/gate0-acceptance.spec.ts tests/gate0-action-coverage.spec.ts tests/gate1-acceptance.spec.ts tests/gate3-rbac-closure.spec.ts tests/gate4-page-optimization.spec.ts",
+    "test:gate5-script": "playwright test tests/gate5-launch-gating.spec.ts"
+  },
+  "dependencies": {
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@dnd-kit/utilities": "^3.2.2",
+    "framer-motion": "^12.35.2",
+    "lucide-react": "^0.563.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "vaul": "^1.1.2",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}
